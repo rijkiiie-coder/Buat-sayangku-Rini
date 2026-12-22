@@ -36,7 +36,7 @@ function cekJawaban2() {
 }
 
 function cekJawaban3() {
-    const jawaban = document.querySelector('input[name="jawaban1"]:checked');
+    const jawaban = document.querySelector('input[name="jawaban3"]:checked');
 
     if (!jawaban) {
         alert("Pilih jawaban dulu sayang! 😤");
