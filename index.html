@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FOR MY PRETTY GIRL</title>
+    <link rel="stylesheet" href="index.css">
+    <script src="index.js" defer></script>
+</head>
+<body>
+    <div id="page1">
+        <h1>HAPPY BIRTHDAY RINI❤️</h1>
+        <h2>Aku Punya Hadiah Spesial Buat kamu🎁</h2>
+        <button onclick="nextPage(1, 2)">Next 😄</button>
+    </div>
+
+    <div id="page2" style="display: none;">
+        <h1>Are you ready for your surprise??🧧🧧</h1>
+        <button onclick="nextPage(2, 3)">READYY🤩🤩</button>
+    </div>
+
+    <div id="page3" style="display: none;">
+        <h1>TAPIII SEBELUM KE HADIAH, AKU ADA BEBERAPA PERTANYAAN DULUU<br>
+        buat memastikan bahwa kamu beneran cewe akuu wkwkw😆</h1>
+        <button onclick="nextPage(3, 4)">LETS START😏😏</button>
+    </div>
+
+    <div id="page4" style="display: none;">
+        <h1>Pertanyaan pertama 💗</h1>
+        <h2>Kapan pertama kali kita kenal?</h2>
+        <div class="pilihan">
+            <label>
+                <input type="radio" name="jawaban1" value="A">A. SD
+            </label>
+             <label>
+                <input type="radio" name="jawaban1" value="B">B. SMA
+            </label>
+             <label>
+                <input type="radio" name="jawaban1" value="C">C. OSMARU
+            </label>
+        </div>
+       <button onclick="cekJawaban1()">Lanjutt</button>
+    </div>
+
+     <div id="page5" style="display: none;">
+        <h1>Pertanyaan kedua 💗</h1>
+        <h2>Apa nama tempat firstdate kita?</h2>
+        <div class="isian">
+            <label>
+                <input type="text" id="jawaban2" placeholder="Tulis Jawabannya di sini..">
+            </label>
+        </div>
+        <button onclick="cekJawaban2()">Pertanyaan selanjutnyaa</button>
+    </div>
+
+    <div id="page6" style="display: none;">
+        <h1>Pertanyaan Terakhir😆</h1>
+        <h2>Tanggal berapa si Nurdin Lahir?</h2>
+        <div class="pilihan">
+                <label>
+                    <input type="radio" name="jawaban1" value="A">A. 29
+                </label>
+                <label>
+                    <input type="radio" name="jawaban1" value="B">B. 23
+                </label>
+                <label>
+                    <input type="radio" name="jawaban1" value="C">C. 14
+                </label>
+        </div>
+        <button onclick="cekJawaban3()">Lanjutt</button>
+    </div>
+         <div id="page7" style="display: none;">
+                <h1>YEAYYY LULUSSS 😍❤️</h1>
+                <h2>Happy birthday sayanggg 🎂<br>Ini hadiah buat kamuuu</h2>
+
+                <iframe src="https://www.youtube.com/embed/aKKoIcK0le0"
+                        title="buat rini"
+                        frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen></iframe>
+                <br><br>
+                <a href="ppthadiah.pptx" Download>
+                <button>Download PPT-nya 💌</button></a>
+                <button onclick="nextPage(7, 8)">Next</button>
+        </div>
+        <div id="page8" style="display: none;">
+                <h1>MAKASI YAAA UDA SELALU ADA BUAT AKU..<br>HAPPY BIRTHDAYY🤩🎉🎉💗</h1>
+                <button onclick="nextPage(8, 1)">Kembali ke awal</button>
+        </div>
+</body>
+</html>
